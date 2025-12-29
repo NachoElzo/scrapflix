@@ -1,0 +1,311 @@
+ .login-fab {
+   background: #444;
+   color: #fff;
+   border: none;
+   border-radius: 50px;
+   padding: 0.7rem 1.6rem;
+   font-size: 1.15rem;
+   font-weight: 700;
+   box-shadow: 0 2px 8px #0005;
+   cursor: pointer;
+   z-index: 100;
+   display: flex;
+   align-items: center;
+   gap: 0.5rem;
+   transition: background 0.2s, transform 0.1s;
+   height: 44px;
+ }
+ .login-fab:hover {
+   background: #666;
+   transform: scale(1.05);
+ }
+
+@media (max-width: 600px) {
+  .header-buttons {
+    position: static !important;
+    flex-wrap: wrap;
+    gap: 0.7rem !important;
+    margin-top: 0.5rem !important;
+    margin-right: 0 !important;
+    justify-content: center !important;
+  }
+  .cart-fab, .login-fab {
+    width: 100%;
+    min-width: 120px;
+    justify-content: center;
+  }
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #141414;
+  color: #fff;
+}
+
+.header {
+  width: 100vw;
+  background: #141414;
+  padding: 2rem 0 1rem 0;
+  text-align: center;
+  font-size: 2.7rem;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-weight: 900;
+  color: #e50914;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 16px #000a;
+}
+
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+.tab-btn {
+  background: #222;
+  border: none;
+  border-radius: 18px;
+  padding: 0.7rem 2.2rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+  box-shadow: 0 2px 8px #0005;
+  letter-spacing: 1px;
+}
+.tab-btn.active {
+  background: #e50914;
+  color: #fff;
+  transform: scale(1.08);
+  box-shadow: 0 4px 18px #e5091440;
+}
+
+
+.movie-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.2rem;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+.movie-card {
+  background: #181818;
+  border-radius: 18px;
+  box-shadow: 0 2px 18px #000a;
+  width: 220px;
+  padding: 0.7rem 0.7rem 1.2rem 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.18s, box-shadow 0.18s;
+  border: 2px solid transparent;
+}
+.movie-card:hover {
+  transform: scale(1.04) translateY(-6px);
+  box-shadow: 0 8px 32px #e5091440, 0 2px 18px #000a;
+  border: 2px solid #e50914;
+}
+
+
+.movie-img-wrap {
+  width: 170px;
+  height: 240px;
+  background: #333;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 2px 12px #0008;
+}
+.movie-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.movie-title {
+  font-size: 1.18rem;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+.movie-label {
+  font-size: 0.97rem;
+  margin-bottom: 0.18rem;
+  color: #b3b3b3;
+}
+
+
+.explanation {
+  margin-top: 2.5rem;
+  background: #181818;
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  color: #fff;
+  font-size: 1.08rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 2px 12px #000a;
+}
+.explanation h3 {
+  margin-top: 0;
+  color: #e50914;
+  letter-spacing: 1px;
+}
+
+
+@media (max-width: 900px) {
+  .movie-list {
+    gap: 1.2rem;
+  }
+  .movie-card {
+    width: 170px;
+    padding: 0.5rem 0.5rem 1rem 0.5rem;
+  }
+  .movie-img-wrap {
+    width: 120px;
+    height: 170px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+  }
+  .tabs {
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin-bottom: 1.2rem;
+  }
+  .tab-btn {
+    padding: 0.5rem 1.1rem;
+    font-size: 1rem;
+    border-radius: 12px;
+  }
+  .movie-list {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+  }
+  .movie-card {
+    width: 95vw;
+    max-width: 340px;
+    min-width: 0;
+    padding: 0.5rem 0.5rem 1rem 0.5rem;
+  }
+  .movie-img-wrap {
+    width: 90vw;
+    max-width: 220px;
+    height: 140px;
+  }
+  .movie-title {
+    font-size: 1rem;
+  }
+  .movie-label {
+    font-size: 0.93rem;
+  }
+  .explanation {
+    font-size: 0.98rem;
+    padding: 0.7rem 0.5rem;
+  }
+}
+/* Add to the end of your scrapy.css file */
+
+.cart-fab {
+  background: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 0.7rem 1.6rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  box-shadow: 0 2px 8px #e5091440;
+  cursor: pointer;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background 0.2s, transform 0.1s;
+  min-width: 120px;
+  max-width: 180px;
+  flex: 1 1 0;
+  justify-content: center;
+  height: 44px;
+  white-space: nowrap;
+}
+.header-buttons {
+  position: fixed;
+  top: 2.2rem;
+  right: 2.2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1rem;
+  z-index: 101;
+  min-width: 280px;
+}
+.cart-fab:hover {
+  background: #b0060f;
+  transform: scale(1.05);
+}
+.cart-fab-count {
+  background: #fff;
+  color: #e50914;
+  border-radius: 50%;
+  padding: 0.1rem 0.6rem;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-left: 0.3rem;
+}
+.cart-btn {
+  background: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 0.5rem 1.2rem;
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #e5091440;
+  transition: background 0.2s, transform 0.1s;
+  margin-top: 1.1rem;
+  margin-bottom: 0.3rem;
+  width: 85%;
+  align-self: center;
+  display: block;
+}
+.cart-btn:disabled {
+  background: #444;
+  color: #bbb;
+  cursor: not-allowed;
+}
+.cart-btn:hover:not(:disabled) {
+  background: #b0060f;
+  transform: scale(1.04);
+}
+@media (max-width: 900px) {
+  .cart-fab {
+    top: 1.1rem;
+    right: 1.1rem;
+    padding: 0.5rem 1.1rem;
+    font-size: 1rem;
+  }
+}
+@media (max-width: 600px) {
+  .cart-btn {
+    padding: 0.5rem 1.1rem;
+    font-size: 0.98rem;
+    border-radius: 10px;
+    width: 98%;
+  }
+}
